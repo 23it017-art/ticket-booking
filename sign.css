@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #cfe8e8;
+}
+.container {
+  width: 300px;
+  margin: 80px auto;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 4px;
+}
+h1 {
+  text-align: center;
+  color: #003366;
+}
+.subtitle {
+  text-align: center;
+  font-size: 13px;
+}
+hr {
+  margin: 15px 0;
+}
+label {
+  font-size: 14px;
+}
+input {
+  width: 100%;
+  padding: 7px;
+  margin-top: 5px;
+}
+button {
+  width: 100%;
+  padding: 8px;
+  background-color: #003366;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #0055aa;
+}
+.small-text {
+  font-size: 12px;
+  text-align: center;
+  margin-top: 10px;
+}
+.back-btn {
+  margin-top: 10px;
+}
+.sign{
+  background-image: url("tic6.jpeg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: calc(100vh - 60px);
+  padding: 20px;
+  margin: 0;
+};
